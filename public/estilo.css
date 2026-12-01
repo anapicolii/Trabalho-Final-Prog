@@ -20,7 +20,7 @@ button {
   cursor: pointer;
   min-height: 44px;
 }
-button:hover:enabled { background: #184b2b; }
+button:hover:enabled { background: #e181d1; }
 button:disabled { opacity: .5; cursor: not-allowed; }
 button.secundario { background: #fff; color: var(--verde); }
 button.secundario:hover:enabled { background: #edf4ee; }
@@ -33,7 +33,7 @@ button.perigo:hover:enabled { background: #fff0ef; }
 .instituicao { color: var(--verde); font-weight: 700; font-size: .9rem; }
 h1 { margin: .25rem 0; font-size: clamp(2rem, 5vw, 2.7rem); line-height: 1.2; letter-spacing: -.035em; }
 h2 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 .6rem; overflow-wrap: anywhere; }
-.disciplina, .ajuda, .subtitulo, .rodape { color: #53665a; font-size: .9rem; }
+.disciplina, .ajuda, .subtitulo, .rodape { color: #665363; font-size: .9rem; }
 .grade { display: grid; grid-template-columns: minmax(250px, .85fr) minmax(0, 1.5fr); gap: 1.25rem; align-items: start; padding-block: 1.5rem; }
 .coluna { display: grid; gap: 1.25rem; min-width: 0; }
 .painel { background: #fff; border: 1px solid var(--borda); border-radius: .5rem; padding: 1.3rem; min-width: 0; }
@@ -48,7 +48,7 @@ h2 { font-size: 1.2rem; line-height: 1.35; margin: 0 0 .6rem; overflow-wrap: any
 .musica:hover:enabled { background: #edf4ee; }
 .musica[aria-pressed="true"] { background: #edf4ee; border-color: var(--verde); box-shadow: inset 3px 0 var(--verde); }
 .musica strong, .musica span { display: block; }
-.musica span { color: #53665a; font-size: .88rem; }
+.musica span { color: #665362; font-size: .88rem; }
 .sobretitulo { color: var(--verde); text-transform: uppercase; letter-spacing: .06em; font-size: .73rem; font-weight: 700; margin: 0 0 .45rem; }
 .subtitulo { margin: .2rem 0 .9rem; overflow-wrap: anywhere; }
 .acoes { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: 1rem .6rem; }
