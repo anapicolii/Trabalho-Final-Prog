@@ -105,7 +105,7 @@ if (require.main === module) {
     if (!Number.isInteger(porta) || porta < 1 || porta > 65535) {
         throw new Error('Configure PORT com um número inteiro entre 1 e 65535');
     }
-    app.listen(porta, '127.0.0.1', function () {
+    app.listen(porta, '0.0.0.0', function () {
         console.log('Karaokê disponível em http://127.0.0.1:' + porta);
     });
 }
