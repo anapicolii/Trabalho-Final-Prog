@@ -81,7 +81,7 @@ Depois da operação, o servidor devolve uma resposta em JSON para a interface, 
 
 O desenvolvimento envolveu a construção de uma aplicação de karaokê integrada a uma API e a um banco de dados.
 
-Durante a implementação, houve auxílio externo de Alysson e utilização de diferentes ferramentas de inteligência artificial.
+Durante a implementação, houve auxílio externo do Alysson e utilização de diferentes ferramentas de inteligência artificial.
 
 A participação dos integrantes ocorreu em diferentes etapas do trabalho, incluindo atividades de configuração, acompanhamento do desenvolvimento, testes, ajustes e organização do projeto.
 
@@ -89,11 +89,7 @@ Também foi realizado um processo de estudo do código-fonte, com o objetivo de 
 
 ## 9. Uso de ferramentas de inteligência artificial
 
-Durante o desenvolvimento do projeto, foram utilizadas diferentes ferramentas de inteligência artificial como apoio ao processo de implementação.
-
-Não foi possível identificar com precisão todas as tarefas específicas realizadas por essas ferramentas durante a implementação inicial.
-
-Posteriormente, a inteligência artificial também foi utilizada como apoio ao estudo do projeto, auxiliando na compreensão dos arquivos, das funcionalidades e dos conceitos de programação envolvidos.
+Durante o desenvolvimento do projeto, foram utilizadas diferentes ferramentas de inteligência artificial como apoio ao processo de implementação. Posteriormente, a inteligência artificial também foi utilizada como apoio ao estudo do projeto.
 
 A utilização dessas ferramentas foi acompanhada da necessidade de estudar, configurar e testar a aplicação, buscando compreender o funcionamento do sistema desenvolvido.
 
